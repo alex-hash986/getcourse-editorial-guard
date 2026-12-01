@@ -1,0 +1,7 @@
+chromadb>=1.1,<2
+openai>=1.60,<3
+python-dotenv>=1,<2
+PyYAML>=6,<7
+streamlit>=1.40,<2
+playwright>=1.49,<2
+python-pptx>=1.0,<2
